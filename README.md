@@ -25,7 +25,7 @@ He acompañado a cientos de personas en Latinoamérica a aprender desarrollo de 
 - **[Adalid](https://www.adalid.cl/)**: docente, coordinador académico y diseñador curricular
 - **[Talento Digital Chile](https://talentodigitalparachile.cl/)**: asesor y auditor de programas de formación
 - **[Desafío Latam](https://desafiolatam.com/)**: docente y diseñador instruccional
-- **Docente** en [Universidad del Desarrollo](https://udd.cl/), [USACH](https://www.usach.cl/), [Inforcap](https://inforcap.cl/) y [Grupo Corporis](https://corporis.cl/)
+- **Docente** en [Universidad del Desarrollo](https://udd.cl/), [Inforcap](https://inforcap.cl/) y [Grupo Corporis](https://corporis.cl/)
 
 ## 🛠️ Stack
 
