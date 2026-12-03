@@ -1,6 +1,6 @@
 # 👋 Brayan Díaz C
 
-**Cofundador y CTO de Iqonno, consultor y docente.**
+**Cofundador y CTO de Iqonno | Creo productos digitales | Consultor y docente de software**
 
 Construyo productos, asesoro a empresas y enseño a programar. Aquí encontrarás las plantillas y herramientas en español que publico para otros desarrolladores.
 
